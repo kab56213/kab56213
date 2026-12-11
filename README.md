@@ -1,16 +1,55 @@
-## Hi there 👋
+# Kwame Amponsem Bremang
 
-<!--
-**kab56213/kab56213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student · Business Systems Apprentice · Independent developer**
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kwamebremang)
+[![TransferPath](https://img.shields.io/badge/TransferPath-Live%20demo-147D64?style=flat-square)](https://transferpath.onrender.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build software that turns data into useful decisions. My interests span statistical modeling, data science, machine learning, and software engineering, with a particular interest in making technical tools accessible to students and communities.
+
+## Featured projects
+
+| Project | What I built | Explore |
+|---|---|---|
+| **TransferPath** | A deployed university transfer decision-support platform combining federal education data, a weighted ranking model, affordability analysis, and provisional coursework checklists. | [Source](https://github.com/kab56213/TransferPath) · [Live demo](https://transferpath.onrender.com) |
+| **BridgeLab** | A project-based learning platform with structured technical challenges, synthetic datasets, participant workflows, evaluation rubrics, and submission security controls. | [Source](https://github.com/kab56213/bridgelab) |
+
+### Engineering highlights
+
+- **TransferPath:** Python, Flask, pandas, REST API integration, interpretable scoring, automated tests, and cloud deployment on Render.
+- **BridgeLab:** Python, Flask, SQLite, data processing, structured evaluation, access controls, and automated upload-security tests.
+
+## Experience & education
+
+- **Business Systems Apprentice — Allstate / National General**  
+  Regression testing, documentation, business systems, SQL learning, and internal AI tooling.
+- **A.S. in Computer Science — Tidewater Community College**  
+  Coursework in programming, data structures, calculus, and discrete mathematics. Member of Phi Theta Kappa.
+
+## Technical toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B07219?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Current focus
+
+- Developing research experience and strengthening my statistical and computational foundations.
+- Improving TransferPath's data coverage, program-specific readiness models, and ranking methodology.
+- Building reproducible analytical projects with clear documentation and measurable outcomes.
+
+## Beyond the code
+
+I started BridgeLab to help learners build practical skills through realistic challenges. I have also organized free introductory Python lessons for 19 students.
+
+I value transparent methodology, thoughtful engineering, and technology that solves meaningful problems.
+
+---
+
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/kwamebremang)
