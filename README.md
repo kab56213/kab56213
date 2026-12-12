@@ -19,6 +19,12 @@ I build software that turns data into useful decisions. My interests span statis
 - **TransferPath:** Python, Flask, pandas, REST API integration, interpretable scoring, automated tests, and cloud deployment on Render.
 - **BridgeLab:** Python, Flask, SQLite, data processing, structured evaluation, access controls, and automated upload-security tests.
 
+## Applied research
+
+**Beakr — Applied Researcher** · December 2026
+
+[Medicare Billing Anomaly Analysis](https://github.com/kab56213/medicare-billing-analysis): exploratory analysis of 3.4 million national provider-years, using peer-adjusted anomaly scores, regression, Isolation Forest and retrospective exclusion validation. The Virginia analysis attributed approximately 73% of within-specialty spending variation to service volume; the national combined volume/residual ranking enriched later exclusions 6.6× in the top 1%. These are observational findings, not individual fraud determinations.
+
 ## Experience & education
 
 - **Business Systems Apprentice — Allstate / National General**  
@@ -40,7 +46,7 @@ I build software that turns data into useful decisions. My interests span statis
 
 ## Current focus
 
-- Developing research experience and strengthening my statistical and computational foundations.
+- Continuing applied research and strengthening my statistical and computational foundations.
 - Improving TransferPath's data coverage, program-specific readiness models, and ranking methodology.
 - Building reproducible analytical projects with clear documentation and measurable outcomes.
 
