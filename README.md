@@ -25,6 +25,10 @@ I build software that turns data into useful decisions. My interests span statis
 
 [Medicare Billing Anomaly Analysis](https://github.com/kab56213/medicare-billing-analysis): exploratory analysis of 3.4 million national provider-years, using peer-adjusted anomaly scores, regression, Isolation Forest and retrospective exclusion validation. The Virginia analysis attributed approximately 73% of within-specialty spending variation to service volume; the national combined volume/residual ranking enriched later exclusions 6.6× in the top 1%. These are observational findings, not individual fraud determinations.
 
+
+
+[Federal Sentencing Disparities](https://github.com/kab56213/federal-sentencing-gaps): analyzed 64,736 eligible federal sentencing records across 94 districts using fixed-effects regression, empirical Bayes shrinkage and clustered confidence intervals. Both below-range reduction rates jointly explained 85.3% of estimated between-district variation in a weighted descriptive regression. Results are observational, not causal.
+
 ## Experience & education
 
 - **Business Systems Apprentice — Allstate / National General**  
